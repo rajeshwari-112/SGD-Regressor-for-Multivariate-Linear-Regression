@@ -20,8 +20,8 @@ To write a program to predict the price of the house and number of occupants in 
 ```
 /*
 Program to implement the multivariate linear regression model for predicting the price of the house and number of occupants in the house with SGD regressor.
-Developed by:RANTHIYA S
-RegisterNumber:212225230225  
+Developed by: RAJESHWARI M
+RegisterNumber:212224040262 
 */
 import numpy as np
 from sklearn.datasets import fetch_california_housing
